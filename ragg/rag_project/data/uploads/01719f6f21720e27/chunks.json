@@ -1,0 +1,665 @@
+[
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_1_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_1",
+    "passage_id": "page_1",
+    "text": "Functions In Go",
+    "source": "Functions In Go.pdf (page 1)",
+    "start_position": 0,
+    "end_position": 15,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 1,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_2_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_2",
+    "passage_id": "page_2",
+    "text": "Functions in Golang\n\u2022 A function is a named block of code that \nperforms a specific task. Functions help avoid \nrepeating code and make programs easier to \nunderstand and maintain.\n\u2022 A function is a reusable block of code that \nperforms a particular task.\nSyntax: func functionName(parameters) \nreturnType { // statements return value }",
+    "source": "Functions In Go.pdf (page 2)",
+    "start_position": 0,
+    "end_position": 336,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 2,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_3_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_3",
+    "passage_id": "page_3",
+    "text": "Explanation\nfunc \u2192 Keyword used to declare a function. \nfunctionName \u2192 Name of the function. \nparameters \u2192 Input values (optional). \nreturnType \u2192 Type of value returned (optional). \nreturn \u2192 Sends the result back to the caller. \nParts of a Function\nfunc add(a int, b int) int { return a + b }\nFunction Name \u2192 add \nParameters \u2192 a int, b int\nReturn Type \u2192 int\nFunction Body \u2192 return a + b",
+    "source": "Functions In Go.pdf (page 3)",
+    "start_position": 0,
+    "end_position": 386,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 3,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_4_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_4",
+    "passage_id": "page_4",
+    "text": "Types of Functions in Go\n1. Function with No Parameters and No Return Value\npackage main \nimport \"fmt\" \nfunc greet() { \nfmt.Println(\"Welcome to Golang\") \n} \nfunc main() { \ngreet()\n}\nOutput\nWelcome to Golang",
+    "source": "Functions In Go.pdf (page 4)",
+    "start_position": 0,
+    "end_position": 206,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 4,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_5_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_5",
+    "passage_id": "page_5",
+    "text": "2. Function with Parameters but No Return Value\npackage main \nimport \"fmt\" \nfunc greet(name string) { \nfmt.Println(\"Hello\", name) \n} \nfunc main() {\ngreet(\"Sravani\")\n}\nOutput\nHello Sravani",
+    "source": "Functions In Go.pdf (page 5)",
+    "start_position": 0,
+    "end_position": 187,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 5,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_6_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_6",
+    "passage_id": "page_6",
+    "text": "3. Function with No Parameters but Returns a Value\npackage main\nimport \"fmt\" \nfunc number() int { \nreturn 100\n} \nfunc main() {\nx := number() \nfmt.Println(x) \n}\nOutput\n100",
+    "source": "Functions In Go.pdf (page 6)",
+    "start_position": 0,
+    "end_position": 170,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 6,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_7_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_7",
+    "passage_id": "page_7",
+    "text": "Function Call\nCalling a function means executing it.\nfunc main() { \nadd(10, 20) \n}\nadd \u2192 Function name \n10 and 20 \u2192 Arguments\nParameters vs Arguments\nfunc add(a int, b int) int {\nreturn a + b \n} func main() { \nadd(10, 20)\n}",
+    "source": "Functions In Go.pdf (page 7)",
+    "start_position": 0,
+    "end_position": 223,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 7,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_8_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_8",
+    "passage_id": "page_8",
+    "text": "Parameters: Variables in the function definition a,b\nArguments :Actual values passed during function call 10, 20\nMultiple Return Values: Go allows a function to return more \nthan one value.\npackage main\nimport \"fmt\" \nfunc calculate(a, b int) (int, int) { \nreturn a + b, a * b\n} \nfunc main() {\nsum, product := calculate(5, 4)\nfmt.Println(\"Sum =\", sum)\nfmt.Println(\"Product =\", product)\n}\nOutput\nSum = 9 Product = 20",
+    "source": "Functions In Go.pdf (page 8)",
+    "start_position": 0,
+    "end_position": 414,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 8,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_9_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_9",
+    "passage_id": "page_9",
+    "text": "Named Return Values\npackage main\nimport \"fmt\" \nfunc rectangle(l, b int) (area int) { \narea = l * b\nreturn \n} \nfunc main() { \nfmt.Println(rectangle(10, 5)) \n}\nOutput\n50",
+    "source": "Functions In Go.pdf (page 9)",
+    "start_position": 0,
+    "end_position": 167,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 9,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_10_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_10",
+    "passage_id": "page_10",
+    "text": "Variadic Function: A variadic function accepts any number of \narguments.\npackage main\nimport \"fmt\u201c\nfunc sum(nums ...int) int {\ntotal := 0\nfor _, value := range nums {\ntotal += value\n} \nreturn total\n} \nfunc main() { \nfmt.Println(sum(10, 20))\nfmt.Println(sum(10, 20, 30))\nfmt.Println(sum(10, 20, 30, 40)) \n}\nOutput\n30 60 100",
+    "source": "Functions In Go.pdf (page 10)",
+    "start_position": 0,
+    "end_position": 322,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 10,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_11_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_11",
+    "passage_id": "page_11",
+    "text": "Anonymous Function: A function without a name.\npackage main\nimport \"fmt\" \nfunc main() { \nfunc() {\nfmt.Println(\"Hello Golang\")\n}() \n}\nOutput\nHello Golang",
+    "source": "Functions In Go.pdf (page 11)",
+    "start_position": 0,
+    "end_position": 152,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 11,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_12_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_12",
+    "passage_id": "page_12",
+    "text": "Recursive Function: A function that calls itself.\npackage main \nimport \"fmt\" \nfunc factorial(n int) int { \nif n == 0 {\nreturn 1 \n} \nreturn n * factorial(n-1) \n} \nfunc main() { \nfmt.Println(factorial(5))\n}\nOutput\n120",
+    "source": "Functions In Go.pdf (page 12)",
+    "start_position": 0,
+    "end_position": 215,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 12,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_13_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_13",
+    "passage_id": "page_13",
+    "text": "\u2022 A function in Go is a reusable, named block of code that \nperforms a specific task. It can accept input through \nparameters and optionally return one or more values. \nFunctions improve code reusability, readability, and \nmaintainability.\nAdvantages of Functions\n\u2022 Code reusability \n\u2022 Reduces code duplication \n\u2022 Easier debugging \n\u2022 Improves readability \n\u2022 Makes programs modular \n\u2022 Simplifies maintenance",
+    "source": "Functions In Go.pdf (page 13)",
+    "start_position": 0,
+    "end_position": 406,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 13,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_14_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_14",
+    "passage_id": "page_14",
+    "text": "The syntax to define a function in Golang is:\nfunc functionName(parameter1 type, parameter2 type) returnType { \n// Function body \nreturn value\n}\nFunction with No Parameters and No Return Value\npackage main \nimport \"fmt\" \nfunc greet() { \nfmt.Println(\"Welcome to Golang\")\n} \nfunc main() {\ngreet() \n}\nOutput:\nWelcome to Golang",
+    "source": "Functions In Go.pdf (page 14)",
+    "start_position": 0,
+    "end_position": 323,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 14,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_15_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_15",
+    "passage_id": "page_15",
+    "text": "Function with Parameters and Return Value\npackage main\nimport \"fmt\" \nfunc add(a int, b int) int { \nreturn a + b\n}\nfunc main() {\nresult := add(10, 20) \nfmt.Println(\"Sum =\", result)\n}\nOutput:\nSum = 30",
+    "source": "Functions In Go.pdf (page 15)",
+    "start_position": 0,
+    "end_position": 198,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 15,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_16_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_16",
+    "passage_id": "page_16",
+    "text": "Function with Multiple Parameters\npackage main\nimport \"fmt\" \nfunc multiply(x, y int) int {\nreturn x * y \n} \nfunc main() {\nfmt.Println(multiply(5, 6)) \n}\nOutput:\n30\n\u2022 The syntax to define a function in Go is:\n\u2022 func functionName(parameters) returnType { // statements \n}\n\u2022 Here, func is the keyword used to define a function, \nfollowed by the function name, optional parameters, \noptional return type, and the function body.",
+    "source": "Functions In Go.pdf (page 16)",
+    "start_position": 0,
+    "end_position": 423,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 16,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_17_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_17",
+    "passage_id": "page_17",
+    "text": "\u2022 User-Defined Functions: A user-defined function is a function created by \nthe programmer to perform a specific task.\nSyntax: func functionName(parameters) returnType { // statements }\npackage main\nimport \"fmt\" \nfunc add(a, b int) int { \nreturn a + b \n}\nfunc main() { \nresult := add(10, 20) \nfmt.Println(result) \n}\nOutput\n30",
+    "source": "Functions In Go.pdf (page 17)",
+    "start_position": 0,
+    "end_position": 325,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 17,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_18_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_18",
+    "passage_id": "page_18",
+    "text": "Built-in Functions: Built-in functions are functions already provided by Go. \nYou can use them directly without creating them.\nCommon Built-in Functions\nlen(): Returns the length.\npackage main \nimport \"fmt\u201c\nfunc main() {\ns := \"Golang\u201c\nfmt.Println(len(s)) \n}\nOutput: 6\nmake(): Creates slices, maps, and channels.\nnumbers := make([]int, 5)\nappend(): Adds elements to a slice.\nslice := []int{10,20} slice = append(slice,30)\nOutput:[10 20 30]\ncopy(): Copies one slice into another.\na := []int{1,2,3}\nb := make([]int,3) \ncopy(b,a)\nOutput:[1 2 3]",
+    "source": "Functions In Go.pdf (page 18)",
+    "start_position": 0,
+    "end_position": 540,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 18,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_19_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_19",
+    "passage_id": "page_19",
+    "text": "delete(): Deletes a key from a map.\nm := map[string]int{ \n\"Math\":90, \n} \ndelete(m,\"Math\")\npanic(): Stops normal execution.\npanic(\"Error\")\nrecover():Recovers from panic.",
+    "source": "Functions In Go.pdf (page 19)",
+    "start_position": 0,
+    "end_position": 168,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 19,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_20_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_20",
+    "passage_id": "page_20",
+    "text": "Variadic Functions: A variadic function accepts zero or more arguments of \nthe same type.Instead of specifying a fixed number of parameters, use ....\nSyntax: func functionName(parameter ...type) { }\npackage main \nimport \"fmt\u201c\nfunc sum(nums ...int) int { \ntotal := 0 \nfor _, value := range nums {\ntotal += value \n}\nreturn total \n}\nfunc main() {\nfmt.Println(sum(10))\nfmt.Println(sum(10,20))\nfmt.Println(sum(10,20,30))\n}\nOutput:\n10\n30\n60",
+    "source": "Functions In Go.pdf (page 20)",
+    "start_position": 0,
+    "end_position": 434,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 20,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_21_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_21",
+    "passage_id": "page_21",
+    "text": "Anonymous Functions: An anonymous function is a function without a \nname. It is used only where it is defined.\nSyntax: func() { }()\npackage main\nimport \"fmt\u201c\nfunc main() {\nfunc() { \nfmt.Println(\"Hello\") \n}()\n}\nOutput: Hello\nAnonymous Function Assigned to Variable\npackage main\nimport \"fmt\" \nfunc main() { \ngreet := func() { \nfmt.Println(\"Welcome\")\n} \ngreet()\n}\nOutput:Welcome",
+    "source": "Functions In Go.pdf (page 21)",
+    "start_position": 0,
+    "end_position": 375,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 21,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_22_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_22",
+    "passage_id": "page_22",
+    "text": "Advantages:Short code ,Used only once,Common with goroutines and callbacks\nRecursive Functions: A recursive function is a function that calls itself until a stopping condition \n(base case) is reached.\nSyntax: func functionName() {\nif condition { \nReturn\n} \nfunctionName() \n}\nExample\npackage main\nimport \"fmt\" \nfunc factorial(n int) int { \nif n==0 {\nreturn 1\n} \nreturn n*factorial(n-1)\n} \nfunc main() {\nfmt.Println(factorial(5))\n}\nOutput:120",
+    "source": "Functions In Go.pdf (page 22)",
+    "start_position": 0,
+    "end_position": 440,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 22,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_23_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_23",
+    "passage_id": "page_23",
+    "text": "factorial(5)\n5 \u00d7 factorial(4)\n5 \u00d7 4 \u00d7 factorial(3)\n5 \u00d7 4 \u00d7 3 \u00d7 factorial(2)\n5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 factorial(1)\n5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1 \u00d7 factorial(0)\nfactorial(0)=1\noutput :5\u00d74\u00d73\u00d72\u00d71=120\n\u2022 Advantages:Suitable for tree traversal ,Factorial ,Fibonacci ,Tower of Hanoi",
+    "source": "Functions In Go.pdf (page 23)",
+    "start_position": 0,
+    "end_position": 253,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 23,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_24_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_24",
+    "passage_id": "page_24",
+    "text": "Higher-Order Functions: \nA higher-order function is a function that:\nTakes another function as a parameter, or\nReturns another function. \nPassing a Function as an Argument\npackage main\nimport \"fmt\u201c\nfunc add(a, b int) int {\nreturn a + b\n}\nfunc operate(a, b int, op func(int, int) int) int { \nreturn op(a, b)\n} \nfunc main() { \nresult := operate(10, 20, add) \nfmt.Println(result) \n}\nOutput:30\n\uf0e0add is passed as an argument to operate. \n\uf0e0operate calls add(10, 20) and returns the result.",
+    "source": "Functions In Go.pdf (page 24)",
+    "start_position": 0,
+    "end_position": 483,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 24,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_25_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_25",
+    "passage_id": "page_25",
+    "text": "\u2022 Closures:A closure is an anonymous function that remembers and accesses variables from its \nsurrounding scope, even after the outer function has finished executing.\n\u2022 package main \n\u2022 import \"fmt\" \n\u2022 func counter() \n\u2022 func() int {\n\u2022 count := 0\n\u2022 return func() int {\n\u2022 count++\n\u2022 return count\n\u2022\n} }\nfunc main() {\nnext := counter()\nfmt.Println(next())\nfmt.Println(next())\nfmt.Println(next()) }\nOutput: 1 2 3\nExplanation\ncount is declared inside counter(). \nThe anonymous function remembers count. \nEvery call to next() increases the same count value. ,\nUses: Counters ,Caching ,Maintaining state between function calls",
+    "source": "Functions In Go.pdf (page 25)",
+    "start_position": 0,
+    "end_position": 616,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 25,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_26_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_26",
+    "passage_id": "page_26",
+    "text": "Methods in GoA method is a function that is associated with a struct type. It is declared with a receiver.\nSyntax: func (receiver StructName) methodName() { // statements }\npackage \nimport \"fmt\" \ntype Student struct { \nName string \nAge int\n}\nfunc (s Student)\ndisplay() { \nfmt.Println(\"Name:\", s.Name)\nfmt.Println(\"Age:\", s.Age)\n} \nfunc main() {\nst := Student{Name: \"Sravani\u201c,Age: 20}\nst.display()\n}\nOutput:Name: Sravani Age: 20\nStudent is a struct. \n(s Student) is the receiver. \ndisplay() is a method belonging to Student. \nIt is called using the struct variable: st.display(). \nFunction vs Method",
+    "source": "Functions In Go.pdf (page 26)",
+    "start_position": 0,
+    "end_position": 598,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 26,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_27_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_27",
+    "passage_id": "page_27",
+    "text": "Function:\nIndependent block of code\nCalled directly by name \nExample:add(10,20)\nMethod:\nAssociated with a struct\nCalled using a struct object:\nExample: student.display()",
+    "source": "Functions In Go.pdf (page 27)",
+    "start_position": 0,
+    "end_position": 169,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 27,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_28_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_28",
+    "passage_id": "page_28",
+    "text": "Function to Find Even or Odd\npackage main\nimport \"fmt\"\nfunc checkEvenOdd(n int) {\nif n%2 == 0 {\nfmt.Println(\"Even\")\n} else {\nfmt.Println(\"Odd\")\n}\n}\nfunc main() {\ncheckEvenOdd(15)\n}",
+    "source": "Functions In Go.pdf (page 28)",
+    "start_position": 0,
+    "end_position": 180,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 28,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_29_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_29",
+    "passage_id": "page_29",
+    "text": "\u2022 Function to Find the Largest of Three Numbers\npackage main\nimport \"fmt\"\nfunc largest(a, b, c int) int {\nif a > b && a > c {\nreturn a\n} else if b > c {\nreturn b\n}\nreturn c\n}\nfunc main() {\nfmt.Println(\"Largest =\", largest(25, 40, 30))\n}",
+    "source": "Functions In Go.pdf (page 29)",
+    "start_position": 0,
+    "end_position": 236,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 29,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_30_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_30",
+    "passage_id": "page_30",
+    "text": "\u2022 Function to Calculate Factorial\npackage main\nimport \"fmt\" \nfunc factorial(n int) int {\nresult := 1 for i := 1; i <= n; i++ { \nresult = result * I\n} \nreturn result \n} \nfunc main() { \nfmt.Println(\"Factorial =\", factorial(5)) \n}",
+    "source": "Functions In Go.pdf (page 30)",
+    "start_position": 0,
+    "end_position": 227,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 30,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_31_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_31",
+    "passage_id": "page_31",
+    "text": "Function to Check Prime Number\npackage main \nimport \"fmt\u201c\nfunc isPrime(n int) bool { \nif n < 2 { \nreturn false\n}\nfor i := 2; i < n; i++ {\nif n%i == 0 { \nreturn false \n} \n}\nreturn true\n}\nfunc main() { \nif isPrime(17) { \nfmt.Println(\"Prime\")\n}\nelse { \nfmt.Println(\"Not Prime\")\n}\n}",
+    "source": "Functions In Go.pdf (page 31)",
+    "start_position": 0,
+    "end_position": 278,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 31,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_32_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_32",
+    "passage_id": "page_32",
+    "text": "\u2022 Function to Reverse a Number\npackage main\nimport \"fmt\"\nfunc reverse(n int) int {\nrev := 0\nfor n > 0 {\ndigit := n % 10\nrev = rev*10 + digit\nn /= 10\n}\nreturn rev\n}\nfunc main() {\nfmt.Println(\"Reverse =\", reverse(12345))\n}",
+    "source": "Functions In Go.pdf (page 32)",
+    "start_position": 0,
+    "end_position": 220,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 32,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_33_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_33",
+    "passage_id": "page_33",
+    "text": "Function with Multiple Return ValuesGo can return more than one value from a \nfunction.\npackage main\nimport \"fmt\u201c\nfunc calculate(a, b int) (int, int, int) { \nsum := a + b\ndiff := a - b \nproduct := a * b \nreturn sum, diff, product \n} \nfunc main() { \nsum, diff, product := calculate(20, 10)\nfmt.Println(\"Sum =\", sum) \nfmt.Println(\"Difference =\", diff)\nfmt.Println(\"Product =\", product) \n}",
+    "source": "Functions In Go.pdf (page 33)",
+    "start_position": 0,
+    "end_position": 386,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 33,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_34_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_34",
+    "passage_id": "page_34",
+    "text": "Find Lcm of two numbers\npackage main\nimport \"fmt\"\nfunc gcd(a, b int) int {\nfor b != 0 {\na, b = b, a%b\n}\nreturn a\n}\nfunc lcm(a, b int) int {\nreturn (a * b) / gcd(a, b)\n}\nfunc main() {\nfmt.Println(\"LCM =\", lcm(12, 18))\n}",
+    "source": "Functions In Go.pdf (page 34)",
+    "start_position": 0,
+    "end_position": 218,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 34,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_35_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_35",
+    "passage_id": "page_35",
+    "text": "Find GCD of two numbers\npackage main\nimport \"fmt\"\nfunc gcd(a, b int) int {\nfor b != 0 {\na, b = b, a%b\n}\nreturn a\n}\nfunc main() {\nfmt.Println(\"GCD =\", gcd(24, 36))\n}",
+    "source": "Functions In Go.pdf (page 35)",
+    "start_position": 0,
+    "end_position": 164,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 35,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_36_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_36",
+    "passage_id": "page_36",
+    "text": "Give number is polindrome or not\npackage main\nimport \"fmt\"\nfunc reverse(n int) int {\nrev := 0\nfor n > 0 {\ndigit := n % 10\nrev = rev*10 + digit\nn /= 10\n}\nreturn rev\n}\nfunc isPalindrome(n int) bool {\nreturn n == reverse(n)\n}\nfunc main() {\nif isPalindrome(121) {\nfmt.Println(\"Palindrome\")\n} else {\nfmt.Println(\"Not Palindrome\")\n}\n}",
+    "source": "Functions In Go.pdf (page 36)",
+    "start_position": 0,
+    "end_position": 328,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 36,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_37_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_37",
+    "passage_id": "page_37",
+    "text": "Variadic Function: A variadic function can accept any number of arguments.\npackage main\nimport \"fmt\"\nfunc sum(numbers ...int) int {\ntotal := 0\nfor i := 0; i < len(numbers); i++ {\ntotal += numbers[i]\n}\nreturn total\n}\nfunc main() {\nfmt.Println(sum(10, 20))\nfmt.Println(sum(10, 20, 30))\nfmt.Println(sum(10, 20, 30, 40, 50))\n}",
+    "source": "Functions In Go.pdf (page 37)",
+    "start_position": 0,
+    "end_position": 322,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 37,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_38_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_38",
+    "passage_id": "page_38",
+    "text": "Function Returning a Function\npackage main\nimport \"fmt\"\nfunc calculator() func(int, int) int {\nreturn func(a, b int) int {\nreturn a + b\n}\n}\nfunc main() {\nadd := calculator()\nfmt.Println(add(10, 20))\n}a",
+    "source": "Functions In Go.pdf (page 38)",
+    "start_position": 0,
+    "end_position": 201,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 38,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_01719f6f21720e27_page_39_chunk_0",
+    "document_id": "pdf_01719f6f21720e27_page_39",
+    "passage_id": "page_39",
+    "text": "\u2022 Function as a Parameter: A function can also be passed as an argument to another function.\npackage main\nimport \"fmt\"\nfunc add(a, b int) int {\nreturn a + b\n}\nfunc calculate(a, b int, operation func(int, int) int) int {\nreturn operation(a, b)\n}\nfunc main() {\nresult := calculate(10, 20, add)\nfmt.Println(\"Result =\", result)\n}",
+    "source": "Functions In Go.pdf (page 39)",
+    "start_position": 0,
+    "end_position": 325,
+    "metadata": {
+      "pdf_id": "01719f6f21720e27",
+      "filename": "Functions In Go.pdf",
+      "page_number": 39,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  }
+]

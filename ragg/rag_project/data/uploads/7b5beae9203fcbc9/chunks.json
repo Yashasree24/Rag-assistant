@@ -1,0 +1,1022 @@
+[
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_1_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_1",
+    "passage_id": "page_1",
+    "text": "Arrays in Golang\n\u2022 An array is a fixed-size collection of elements of the same data type stored \nin contiguous memory locations. Once an array is declared, its size cannot \nbe changed.\n\u2022 An array is a collection of elements of the same type, with a fixed size. In \nGo, arrays are value types.\n\u2022 Arrays have a fixed size. \n\u2022 All elements must be of the same type. \n\u2022 Arrays are value types (copied on assignment and when passed to \nfunctions). \n\u2022 The built-in len() function returns the number of elements. \n\u2022 In Go, slices ([]T) are used much more often than arrays because they are \nflexible and can grow dynamically. \nIn Go, there are several ways to declare and initialize an array. Here are the \nmain ways with their syntax and examples:",
+    "source": "Arrays-in-golang.pdf (page 1)",
+    "start_position": 0,
+    "end_position": 741,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 1,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_2_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_2",
+    "passage_id": "page_2",
+    "text": "\u2022 When we say arrays are value types in Go, it means that the entire \narray is copied whenever you assign it to another variable or pass it \nto a function.\n\u2022 Example 1: Assigning an array\npackage main\nimport \"fmt\"\nfunc main() {\na := [3]int{1, 2, 3}\nb := a // A copy of 'a' is created\nb[0] = 100\nfmt.Println(a) // [1 2 3]\nfmt.Println(b) // [100 2 3]\n}",
+    "source": "Arrays-in-golang.pdf (page 2)",
+    "start_position": 0,
+    "end_position": 350,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 2,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_3_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_3",
+    "passage_id": "page_3",
+    "text": "\u2022 Example 2: Passing an array to a function\npackage main\nimport \"fmt\"\nfunc change(arr [3]int) {\narr[0] = 100\n}\nfunc main() {\na := [3]int{1, 2, 3}\nchange(a)\nfmt.Println(a)\n} [1 2 3]\nThe function receives a copy of the array, so changes made inside the \nfunction do not affect the original array.",
+    "source": "Arrays-in-golang.pdf (page 3)",
+    "start_position": 0,
+    "end_position": 294,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 3,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_4_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_4",
+    "passage_id": "page_4",
+    "text": "\u2022 To modify the original array: Pass a pointer to the array\npackage main\nimport \"fmt\"\nfunc change(arr *[3]int) {\narr[0] = 100\n}\nfunc main() {\na := [3]int{1, 2, 3}\nchange(&a)\nfmt.Println(a)\n} output:[100 2 3]\n\u2022 Value type = the value is copied during assignment or when passed to a function. \n\u2022 Each array variable has its own copy of the data. \n\u2022 Changes to one array do not affect another unless you pass a pointer to the array.",
+    "source": "Arrays-in-golang.pdf (page 4)",
+    "start_position": 0,
+    "end_position": 429,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 4,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_5_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_5",
+    "passage_id": "page_5",
+    "text": "\u2022 1. Declare an array using var\n\u2022 Syntax: var arrayName [size]datatype\n\u2022 Example: var numbers [5]int\n\u2022 This creates an array of 5 integers. All values are initially 0.\n\u2022 2. Declare and initialize using var\n\u2022 Syntax:\n\u2022 var arrayName [size]dataType = [size]dataType{values}\n\u2022 Example:\n\u2022 var numbers [5]int = [5]int{10, 20, 30, 40, 50}\n\u2022 3. Short variable declaration using :=\n\u2022 Syntax:\n\u2022 arrayName := [size]dataType{values}\n\u2022 Example:\n\u2022 numbers := [5]int{10, 20, 30, 40, 50}",
+    "source": "Arrays-in-golang.pdf (page 5)",
+    "start_position": 0,
+    "end_position": 472,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 5,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_6_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_6",
+    "passage_id": "page_6",
+    "text": "\u2022 4. Let Go automatically determine the size using ...\n\u2022 Syntax: arrayName := [...]dataType{values}\n\u2022 Example: numbers := [...]int{10, 20, 30, 40}\n\u2022 Go automatically determines the size as 4.\n\u2022 5. Initialize specific elements using indexes\n\u2022 Syntax: arrayName := [size]dataType{index: value}\n\u2022 Example: numbers := [5]int{0: 10, 2: 30, 4: 50}\n\u2022 Output:[10 0 30 0 50]",
+    "source": "Arrays-in-golang.pdf (page 6)",
+    "start_position": 0,
+    "end_position": 365,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 6,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_7_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_7",
+    "passage_id": "page_7",
+    "text": "\u2022 The basic array declaration syntax to remember is:\nvar arrayName [size]datatype Example:: var marks [5]int\n\u2022 Here, [5]int is the array type, meaning an array containing exactly 5 \ninteger elements.\n\u2022 arrayName := [...]dataType{values} ,is used to declare and initialize an \narray while letting Go automatically determine its size.\n\u2022 General Syntax: arrayName := [...]dataType{value1, value2, value3, ...}",
+    "source": "Arrays-in-golang.pdf (page 7)",
+    "start_position": 0,
+    "end_position": 406,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 7,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_8_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_8",
+    "passage_id": "page_8",
+    "text": "package main\nimport \"fmt\"\nfunc main() {\nnumbers := [...]int{10, 20, 30, 40, 50}\nfmt.Println(numbers)\n}\nOutput:[10 20 30 40 50]",
+    "source": "Arrays-in-golang.pdf (page 8)",
+    "start_position": 0,
+    "end_position": 126,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 8,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_9_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_9",
+    "passage_id": "page_9",
+    "text": "\u2022 numbers := [...]int{10, 20, 30, 40, 50}\n\u2022 numbers \u2192 Array variable name. \n\u2022 := \u2192 Short variable declaration operator. It declares the variable and \ninitializes it at the same time. \n\u2022 ... \u2192 Three dots tell the Go compiler to count the number of values\nand set the array size automatically. \n\u2022 int \u2192 Data type of all elements in the array. \n\u2022 {10, 20, 30, 40, 50} \u2192 Values stored in the array. \n\u2022 The compiler counts the values:",
+    "source": "Arrays-in-golang.pdf (page 9)",
+    "start_position": 0,
+    "end_position": 429,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 9,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_10_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_10",
+    "passage_id": "page_10",
+    "text": "\u2022 The following two statements are exactly the same:\n\u2022 numbers := [...]int{10, 20, 30, 40, 50} (or)\n\u2022 numbers := [5]int{10, 20, 30, 40, 50}\n\u2022 The only difference is that in the first one, Go calculates the size (5) \nautomatically.\n\u2022 letters := [...]string{\"A\", \"B\", \"C\"}\n\u2022 Go counts 3 values, so the array type becomes: [3]string\n\u2022 When should you use ...?\n\u2022 Use ... when you don't want to count the number of elements yourself. Go will \ndetermine the array size based on the number of values you provide. This makes \nthe code easier to write and maintain if you later add or remove elements.",
+    "source": "Arrays-in-golang.pdf (page 10)",
+    "start_position": 0,
+    "end_position": 592,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 10,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_11_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_11",
+    "passage_id": "page_11",
+    "text": "How can access array elements \n\u2022 We can access array elements using their index. In Go, array indexing starts from \n0 (called zero-based indexing). Syntax : arrayName[index]\n\u2022 arrayName \u2192 Name of the array ,index \u2192 Position of the element (starts from 0)\npackage main\nimport \"fmt\"\nfunc main() {\nnumbers := [5]int{10, 20, 30, 40, 50}\nfmt.Println(numbers[0])\nfmt.Println(numbers[1])\nfmt.Println(numbers[2])\nfmt.Println(numbers[3])\nfmt.Println(numbers[4])\n} output: 10 20 30 40 50",
+    "source": "Arrays-in-golang.pdf (page 11)",
+    "start_position": 0,
+    "end_position": 477,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 11,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_12_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_12",
+    "passage_id": "page_12",
+    "text": "\u2022 Accessing a single element: fmt.Println(numbers[2])\n\u2022 If you try to access an index outside the array size, Go gives a runtime \nerror. Example: fmt.Println(numbers[5])\n\u2022 This causes an error because a 5-element array has valid indexes only \nfrom 0 to 4.\n\u2022 Arrays use zero-based indexing. \n\u2022 Syntax: arrayName[index] , Valid indexes are from 0 to size - 1.",
+    "source": "Arrays-in-golang.pdf (page 12)",
+    "start_position": 0,
+    "end_position": 357,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 12,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_13_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_13",
+    "passage_id": "page_13",
+    "text": "Operations on Arrays\n\u2022 In Go, we can perform several operations on arrays.\n1. Declaration: Create an array. Example: var a [5]int\n2. Initialization: Assign values while creating the array.\na := [5]int{10, 20, 30, 40, 50}\n3. Accessing Elements: Read an element using its index.\n\u2022 Syntax:arrayName[index]\n\u2022 Example:fmt.Println(a[2]) \n\u2022 Output:30",
+    "source": "Arrays-in-golang.pdf (page 13)",
+    "start_position": 0,
+    "end_position": 343,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 13,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_14_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_14",
+    "passage_id": "page_14",
+    "text": "4. Modifying (Updating) Elements: Change the value of an element.\n\u2022 Syntax: arrayName[index] = newValue;\n\u2022 Example: a[1] = 100 ; \nfmt.Println(a) Output:[10 100 30 40 50]\n5. Traversing (Iterating): Visit each element using a loop.\nUsing for: for i := 0; i < len(a); i++ {\nfmt.Println(a[i])\n}\n\u2022 Using range: for index, value := range a {\nfmt.Println(index, value)\n}",
+    "source": "Arrays-in-golang.pdf (page 14)",
+    "start_position": 0,
+    "end_position": 363,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 14,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_15_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_15",
+    "passage_id": "page_15",
+    "text": "6. Finding the Length: Use the built-in len() function.\nfmt.Println(len(a)) Output: 5\n7. Copying an Array: Arrays are copied by value.\na := [3]int{1, 2, 3}\nb := a\nfmt.Println(b)\nOutput: [1 2 3]",
+    "source": "Arrays-in-golang.pdf (page 15)",
+    "start_position": 0,
+    "end_position": 193,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 15,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_16_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_16",
+    "passage_id": "page_16",
+    "text": "8. Comparing Arrays: \nArrays of the same type and size can be compared using == and !=.\na := [3]int{1, 2, 3} \nb := [3]int{1, 2, 3}\nfmt.Println(a == b)\nOutput: true\n9. Passing an Array to a Function: \nfunc display(arr [3]int) {\nfmt.Println(arr)\n}",
+    "source": "Arrays-in-golang.pdf (page 16)",
+    "start_position": 0,
+    "end_position": 245,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 16,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_17_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_17",
+    "passage_id": "page_17",
+    "text": "What is Traversing?\n\u2022 Traversing an arraymeans visiting each element of the array one by \none.\n\u2022 For example: numbers := [5]int{10, 20, 30, 40, 50}\n\u2022 When we traverse it, we visit: 10 \u2192 20 \u2192 30 \u2192 40 \u2192 50\n\u2022 In Go, we can use the range keyword with a for loop to traverse an \narray.\n\u2022 Syntax of range: for index, value := range arrayName {\n// statements\n}",
+    "source": "Arrays-in-golang.pdf (page 17)",
+    "start_position": 0,
+    "end_position": 353,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 17,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_18_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_18",
+    "passage_id": "page_18",
+    "text": "\u2022 for \u2192 starts the loop \n\u2022 index \u2192 stores the index number of the current element \n\u2022 value \u2192 stores the value of the current element \n\u2022 := \u2192 declares index and value \n\u2022 range \u2192 goes through each element of the array \n\u2022 arrayName \u2192 the array we want to traverse",
+    "source": "Arrays-in-golang.pdf (page 18)",
+    "start_position": 0,
+    "end_position": 260,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 18,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_19_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_19",
+    "passage_id": "page_19",
+    "text": "package main\nimport \"fmt\"\nfunc main() {\nnumbers := [5]int{10, 20, 30, 40, 50}\nfor index, value := range numbers {\nfmt.Println(index, value)\n}\n} \noutput:\nIndex value\n0 10\n1 20\n2 30\n3 40\n4 50",
+    "source": "Arrays-in-golang.pdf (page 19)",
+    "start_position": 0,
+    "end_position": 189,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 19,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_20_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_20",
+    "passage_id": "page_20",
+    "text": "If you only want the values\nSometimes you don't need the index. You can use the blank identifier _.\nfor _, value := range numbers {\nfmt.Println(value)\n}\nOutput:\n10\n20\n30\n40\n50",
+    "source": "Arrays-in-golang.pdf (page 20)",
+    "start_position": 0,
+    "end_position": 175,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 20,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_21_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_21",
+    "passage_id": "page_21",
+    "text": "\u2022 _ ignores the index. \n\u2022 value receives each array element. \n\u2022 So: for _, value := range numbers\n\u2022 \"For every element in numbers, ignore its index and give me its value.\u201c\n\u2022 If you only want the indexes\nfor index := range numbers {\nfmt.Println(index)\n}\noutput:0 1 2 3 4",
+    "source": "Arrays-in-golang.pdf (page 21)",
+    "start_position": 0,
+    "end_position": 269,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 21,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_22_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_22",
+    "passage_id": "page_22",
+    "text": "\u2022 The range keyword is very useful for traversing arrays, slices, strings, \nmaps, and other Go collections.\nfor index, value := range arrayName {\nfmt.Println(index, value)\n}\nAnd if you don't need the index:\nfor _, value := range arrayName {\nfmt.Println(value)\n}",
+    "source": "Arrays-in-golang.pdf (page 22)",
+    "start_position": 0,
+    "end_position": 261,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 22,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_23_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_23",
+    "passage_id": "page_23",
+    "text": "range is used with for to traverse each element of an array, and it normally provides \nthe element's index and value.\npackage main\nimport \"fmt\"\nfunc main() {\nnumbers := [4]int{10, 20, 30, 40}\nfor index, value := range numbers {\nfmt.Println(\"Index:\", index, \"Value:\", value)\n}\n}\nOutput:\nIndex: 0 Value: 10\nIndex: 1 Value: 20\nIndex: 2 Value: 30\nIndex: 3 Value: 40",
+    "source": "Arrays-in-golang.pdf (page 23)",
+    "start_position": 0,
+    "end_position": 361,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 23,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_24_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_24",
+    "passage_id": "page_24",
+    "text": "\u2022 4. range automatically stops:You don't need to write a condition \n\u2022 like: i< len(numbers)\n\u2022 The range loop automatically visits every element and stops after the \nlast element.",
+    "source": "Arrays-in-golang.pdf (page 24)",
+    "start_position": 0,
+    "end_position": 178,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 24,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_25_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_25",
+    "passage_id": "page_25",
+    "text": "\u2022 Normal for loop\nfor i := 0; i < len(numbers); i++ {\nfmt.Println(numbers[i])\n}\n\u2022 range loop\nfor _, value := range numbers {\nfmt.Println(value)\n}\nThe range version is often simpler when you just want to visit every element.",
+    "source": "Arrays-in-golang.pdf (page 25)",
+    "start_position": 0,
+    "end_position": 223,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 25,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_26_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_26",
+    "passage_id": "page_26",
+    "text": "\u2022 5. range can be used with arrays and slices\nArray numbers := [3]int{10, 20, 30}\nfor _, value := range numbers {\nfmt.Println(value)\n}\n\u2022 Slice\nnumbers := []int{10, 20, 30}\nfor _, value := range numbers {\nfmt.Println(value)\n}\n\u2022 The syntax is the same.",
+    "source": "Arrays-in-golang.pdf (page 26)",
+    "start_position": 0,
+    "end_position": 250,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 26,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_27_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_27",
+    "passage_id": "page_27",
+    "text": "\u2022 6. range can also be used with strings\nname := \"Go\"\nfor index, value := range name {\nfmt.Println(index, value)}\nFor strings, range gives the byte index and the rune (Unicode character).\nfor index, value := range arrayName { // code }\n\u2022 If you need only the index: for index := range arrayName { // code}\nrange means \"go through each element one by one.\" It is commonly used \nwith for loops to traverse arrays and other collections in Go.",
+    "source": "Arrays-in-golang.pdf (page 27)",
+    "start_position": 0,
+    "end_position": 439,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 27,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_28_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_28",
+    "passage_id": "page_28",
+    "text": "Finding sum and average of array elements\nsum := 0\nfor _, value := range a {\nsum += value\n}\nFinding maximum and minimum\nmax := a[0]\nmin := a[0]",
+    "source": "Arrays-in-golang.pdf (page 28)",
+    "start_position": 0,
+    "end_position": 143,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 28,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_29_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_29",
+    "passage_id": "page_29",
+    "text": "Searching for an element\nLinear search \nCheck whether an element exists\nSorting an array\nsort.Ints(a[:])\nNotice a[:] converts the array into a slice for the sorting function.\nReversing an array\nfor i, j := 0, len(a)-1; i < j; i, j = i+1, j-1 {\na[i], a[j] = a[j], a[i]\n}",
+    "source": "Arrays-in-golang.pdf (page 29)",
+    "start_position": 0,
+    "end_position": 269,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 29,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_30_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_30",
+    "passage_id": "page_30",
+    "text": "Comparing arrays\nif a == b {\nfmt.Println(\"Arrays are equal\")\n}\nPassing arrays to functions\nfunc display(a [5]int) {\nfmt.Println(a)\n}\nArrays as value types\nAssignment creates a copy. \nPassing an array to a function normally passes a copy.",
+    "source": "Arrays-in-golang.pdf (page 30)",
+    "start_position": 0,
+    "end_position": 237,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 30,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_31_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_31",
+    "passage_id": "page_31",
+    "text": "Array of strings\nnames := [3]string{\"Ravi\", \"Sita\", \"John\"}\nArray of structures\nstudents := [2]Student{\n{Name: \"Ravi\"},\n{Name: \"Sita\"},\n}\nArray vs Slice\nArray \u2192 fixed size \nSlice \u2192 dynamic size\nCopying arrays\nb := a",
+    "source": "Arrays-in-golang.pdf (page 31)",
+    "start_position": 0,
+    "end_position": 215,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 31,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_32_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_32",
+    "passage_id": "page_32",
+    "text": "What is a 2D Array?\n\u2022 A 2-dimensional array is an array that contains rows and columns, like a table or matrix.\ncolumn 0 1 2\n+---+---+---+\nRow0 | 1 | 2 | 3 |\n+---+---+---+\nRow 1 | 4 | 5 | 6 |\n+---+---+---+\n\u2022 Syntax: var arrayName [rows][columns]datatype\n\u2022 var matrix [2][3]int",
+    "source": "Arrays-in-golang.pdf (page 32)",
+    "start_position": 0,
+    "end_position": 276,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 32,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_33_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_33",
+    "passage_id": "page_33",
+    "text": "\u2022 matrix := [2][3]int{\n{1, 2, 3},\n{4, 5, 6},\n}\n1 2 3\n4 5 6\n\u2022 Accessing Elements:We use two indexes:\n\u2022 arrayName[row][column]\n\u2022 Example:fmt.Println(matrix[0][0])\u21921\n\u2022 Example:fmt.Println(matrix[1][2])\u21926",
+    "source": "Arrays-in-golang.pdf (page 33)",
+    "start_position": 0,
+    "end_position": 200,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 33,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_34_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_34",
+    "passage_id": "page_34",
+    "text": "\u2022 Traversing a 2D Array:To visit every element, we normally use nested for loops.\n\u2022 package main\nimport \"fmt\"\nfunc main() {\nmatrix := [2][3]int{\n{1, 2, 3},\n{4, 5, 6},\n}\nfor i := 0; i < 2; i++ {\nfor j := 0; j < 3; j++ {\nfmt.Print(matrix[i][j], \" \")\n}\nfmt.Println()\n}\nOutput:1 2 3\n4 5 6",
+    "source": "Arrays-in-golang.pdf (page 34)",
+    "start_position": 0,
+    "end_position": 284,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 34,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_35_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_35",
+    "passage_id": "page_35",
+    "text": "\u2022 Using range with a 2D Array: We can also use nested range loops:\nfor _, row := range matrix {\nfor _, value := range row {\nfmt.Print(value, \" \")\n}\nfmt.Println()\n} \noutput:\n1 2 3 \n4 5 6\nHere, the first range goes through each row, and the second range goes \nthrough each element in that row.\n\u2022 1D array \u2192 one index: a[i]\u2192 var a [5]int\n\u2022 2D array \u2192 two indexes: a[i][j]\u2192var a [2][3]int",
+    "source": "Arrays-in-golang.pdf (page 35)",
+    "start_position": 0,
+    "end_position": 384,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 35,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_36_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_36",
+    "passage_id": "page_36",
+    "text": "Keywords in Go\n\u2022 Keywords are reserved words in the Go programming language. They have a \nspecial meaning to the Go compiler, so we cannot use them as variable names, \nfunction names, or other identifiers.\n\u2022 Go has 25 keywords.\n1. Declaration Keywords\n\u2022 Used to declare variables, constants, types, and packages.\n\u2022 var \u2192 declares variables \n\u2022 const \u2192 declares constants \n\u2022 type \u2192 defines a new type \n\u2022 package \u2192 declares a package \n\u2022 import \u2192 imports packages\n\u2022 Example: var age int\n\u2022 const pi = 3.14",
+    "source": "Arrays-in-golang.pdf (page 36)",
+    "start_position": 0,
+    "end_position": 500,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 36,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_37_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_37",
+    "passage_id": "page_37",
+    "text": "\u2022 2. Control Flow Keywords\n\u2022 Used to control program execution.\n\u2022 if \n\u2022 else \n\u2022 for \n\u2022 switch \n\u2022 case \n\u2022 Default\n\u2022 if age >= 18 {\n\u2022 fmt.Println(\"Adult\")\n\u2022 } else {\n\u2022 fmt.Println(\"Minor\")\n\u2022 }",
+    "source": "Arrays-in-golang.pdf (page 37)",
+    "start_position": 0,
+    "end_position": 190,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 37,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_38_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_38",
+    "passage_id": "page_38",
+    "text": "\u2022 3. Loop Control Keywords\n\u2022 break \u2192 stops a loop or switch \n\u2022 continue \u2192 skips the current iteration \n\u2022 goto \u2192 jumps to a labeled statement \n\u2022 Example:\n\u2022 for i := 1; i <= 5; i++ {\n\u2022 if i == 3 {\n\u2022 continue\n\u2022 }\n\u2022 fmt.Println(i)\n\u2022 }",
+    "source": "Arrays-in-golang.pdf (page 38)",
+    "start_position": 0,
+    "end_position": 230,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 38,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_39_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_39",
+    "passage_id": "page_39",
+    "text": "\u2022 4. Function and Concurrency Keywords\n\u2022 func \u2192 declares a function \n\u2022 return \u2192 returns a value from a function \n\u2022 go \u2192 starts a goroutine \n\u2022 defer \u2192 postpones execution until the surrounding function returns \n\u2022 chan \u2192 declares a channel \n\u2022 Example:\n\u2022 func add(a int, b int) int {\n\u2022 return a + b\n\u2022 }",
+    "source": "Arrays-in-golang.pdf (page 39)",
+    "start_position": 0,
+    "end_position": 299,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 39,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_40_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_40",
+    "passage_id": "page_40",
+    "text": "\u2022 Other Keywords\n\u2022 range \u2192 iterates over arrays, slices, strings, maps, and channels \n\u2022 map \u2192 declares a map \n\u2022 struct \u2192 defines a structure \n\u2022 interface \u2192 defines an interface \n\u2022 select \u2192 waits on multiple channel operations \n\u2022 Example:\n\u2022 for index, value := range numbers {\n\u2022 fmt.Println(index, value)\n\u2022 }",
+    "source": "Arrays-in-golang.pdf (page 40)",
+    "start_position": 0,
+    "end_position": 307,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 40,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_41_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_41",
+    "passage_id": "page_41",
+    "text": "Category Keywords\nDeclaration var, const, type\nPackage package, import\nControl if, else, for, switch, case, default\nLoop control break, continue, goto\nFunctions func, return\nConcurrency go, defer, chan, select\nData structures map, struct, interface\nIteration range",
+    "source": "Arrays-in-golang.pdf (page 41)",
+    "start_position": 0,
+    "end_position": 264,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 41,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_42_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_42",
+    "passage_id": "page_42",
+    "text": "Print an Array\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{10, 20, 30, 40, 50}\nfmt.Println(\"Array:\", arr)\n}\nOutput: Array: [10 20 30 40 50]",
+    "source": "Arrays-in-golang.pdf (page 42)",
+    "start_position": 0,
+    "end_position": 149,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 42,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_43_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_43",
+    "passage_id": "page_43",
+    "text": "Read and Print Array Elements\npackage main\nimport \"fmt\"\nfunc main() {\nvar arr [5]int\nfmt.Println(\"Enter 5 numbers:\")\nfor i := 0; i < 5; i++ {\nfmt.Scan(&arr[i])\n}\nfmt.Println(\"Array elements:\")\nfor i := 0; i < 5; i++ {\nfmt.Println(arr[i])\n}\n}",
+    "source": "Arrays-in-golang.pdf (page 43)",
+    "start_position": 0,
+    "end_position": 241,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 43,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_44_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_44",
+    "passage_id": "page_44",
+    "text": "\u2022 Find the Sum of Array Elements\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{10, 20, 30, 40, 50}\nsum := 0\nfor _, value := range arr {\nsum += value\n}\nfmt.Println(\"Sum =\", sum)\n}\nOutput:Sum = 150",
+    "source": "Arrays-in-golang.pdf (page 44)",
+    "start_position": 0,
+    "end_position": 203,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 44,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_45_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_45",
+    "passage_id": "page_45",
+    "text": "\u2022 Find the Largest Element\n\u2022 package main\nimport \"fmt\"\nfunc main() {\narr := [5]int{25, 10, 50, 15, 30}\nmax := arr[0]\nfor _, value := range arr {\nif value > max {\nmax = value\n}\n}\nfmt.Println(\"Largest =\", max)\n}\nOutput: Largest = 50",
+    "source": "Arrays-in-golang.pdf (page 45)",
+    "start_position": 0,
+    "end_position": 230,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 45,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_46_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_46",
+    "passage_id": "page_46",
+    "text": "Find the Smallest Element\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{25, 10, 50, 15, 30}\nmin := arr[0]\nfor _, value := range arr {\nif value < min {\nmin = value\n}\n}\nfmt.Println(\"Smallest =\", min)\n} \noutput:Smallest = 10",
+    "source": "Arrays-in-golang.pdf (page 46)",
+    "start_position": 0,
+    "end_position": 229,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 46,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_47_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_47",
+    "passage_id": "page_47",
+    "text": "Reverse an Array\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{1, 2, 3, 4, 5}\nfor i := len(arr) - 1; i >= 0; i-- {\nfmt.Print(arr[i], \" \")\n}\n}\n\u2022 Output:5 4 3 2 1",
+    "source": "Arrays-in-golang.pdf (page 47)",
+    "start_position": 0,
+    "end_position": 168,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 47,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_48_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_48",
+    "passage_id": "page_48",
+    "text": "Search for an Element\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{10, 20, 30, 40, 50}\nkey := 30\nfound := false\nfor _, value := range arr {\nif value == key {\nfound = true\nbreak } }\nif found {\nfmt.Println(\"Element found\")\n} else {\nfmt.Println(\"Element not found\") } }\nOutput: Element found",
+    "source": "Arrays-in-golang.pdf (page 48)",
+    "start_position": 0,
+    "end_position": 297,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 48,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_49_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_49",
+    "passage_id": "page_49",
+    "text": "Copy One Array to Another\npackage main\nimport \"fmt\"\nfunc main() {\na := [5]int{1, 2, 3, 4, 5}\nb := a\nfmt.Println(\"Array A:\", a)\nfmt.Println(\"Array B:\", b)\n}\nOutput:\nArray A: [1 2 3 4 5]\nArray B: [1 2 3 4 5]",
+    "source": "Arrays-in-golang.pdf (page 49)",
+    "start_position": 0,
+    "end_position": 205,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 49,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_50_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_50",
+    "passage_id": "page_50",
+    "text": "Demonstrate That Arrays Are Value Types\npackage main\nimport \"fmt\"\nfunc main() {\na := [3]int{1, 2, 3}\nb := a\nb[0] = 100\nfmt.Println(\"A:\", a)\nfmt.Println(\"B:\", b)\n}\nOutput:\nA: [1 2 3]\nB: [100 2 3]",
+    "source": "Arrays-in-golang.pdf (page 50)",
+    "start_position": 0,
+    "end_position": 194,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 50,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_51_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_51",
+    "passage_id": "page_51",
+    "text": "Find the Average of Array Elements\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{10, 20, 30, 40, 50}\nsum := 0\nfor _, value := range arr {\nsum += value\n}\naverage := float64(sum) / float64(len(arr));\nfmt.Println(\"Average =\", average);\n}\nOutput:\nAverage = 30",
+    "source": "Arrays-in-golang.pdf (page 51)",
+    "start_position": 0,
+    "end_position": 263,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 51,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_52_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_52",
+    "passage_id": "page_52",
+    "text": "Find miminum and maximum element in an array\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{10, 25, 5, 40, 15}\nmax := arr[0]\nmin := arr[0]\nfor i := 1; i < len(arr); i++ {\nif arr[i] > max {\nmax = arr[i] }\nif arr[i] < min {\nmin = arr[i] } }\nfmt.Println(\"Maximum element:\", max)\nfmt.Println(\"Minimum element:\", min)\n} output: Maximum element: 40 Minimum element: 5",
+    "source": "Arrays-in-golang.pdf (page 52)",
+    "start_position": 0,
+    "end_position": 368,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 52,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_53_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_53",
+    "passage_id": "page_53",
+    "text": "sort array elements in ascending order:\npackage main\nimport \"fmt\"\nfunc main() {\narr := [5]int{40, 10, 30, 20, 50}\n// Sorting using Bubble Sort\nfor i := 0; i < len(arr)-1; i++ {\nfor j := 0; j < len(arr)-i-1; j++ {\nif arr[j] > arr[j+1] {\n// Swap elements\narr[j], arr[j+1] = arr[j+1], arr[j]\n}\n}\n}\nfmt.Println(\"Sorted array:\", arr)\n}\nOutput:Sorted array: [10 20 30 40 50]",
+    "source": "Arrays-in-golang.pdf (page 53)",
+    "start_position": 0,
+    "end_position": 368,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 53,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_54_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_54",
+    "passage_id": "page_54",
+    "text": "Count Positive, Negative, and Zero Elements\npackage main\nimport \"fmt\"\nfunc main() {\narr := [6]int{10, -5, 0, 20, -10, 0}\npositive := 0\nnegative := 0\nzero := 0\nfor i := 0; i < len(arr); i++ {\nif arr[i] > 0 {\npositive++\n} else if arr[i] < 0 {\nnegative++\n} else {\nzero++ } } \nfmt.Println(\"Positive:\", positive)\nfmt.Println(\"Negative:\", negative)\nfmt.Println(\"Zero:\", zero)\n}Output: Positive: 2 Negative: 2 Zero: 2",
+    "source": "Arrays-in-golang.pdf (page 54)",
+    "start_position": 0,
+    "end_position": 410,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 54,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_55_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_55",
+    "passage_id": "page_55",
+    "text": "Merge Two Arrays\npackage main\nimport \"fmt\"\nfunc main() {\narr1 := []int{10, 20, 30}\narr2 := []int{40, 50, 60}\nresult := append(arr1, arr2...)\nfmt.Println(\"Merged array:\", result)\n}Output:\nMerged array: [10 20 30 40 50 60]\nHere, ... is used to pass all elements of arr2 to append.",
+    "source": "Arrays-in-golang.pdf (page 55)",
+    "start_position": 0,
+    "end_position": 278,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 55,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_56_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_56",
+    "passage_id": "page_56",
+    "text": "Remove Duplicate Elements\npackage main\nimport \"fmt\"\nfunc main() {\narr := []int{10, 20, 10, 30, 20, 40}\nresult := []int{}\nfor i := 0; i < len(arr); i++ {\nfound := false\nfor j := 0; j < len(result); j++ {\nif arr[i] == result[j] {\nfound = true\nbreak } }\nif !found {\nresult = append(result, arr[i]) } }\nfmt.Println(\"Array without duplicates:\", result;} }\nOutput: Array without duplicates: [10 20 30 40]",
+    "source": "Arrays-in-golang.pdf (page 56)",
+    "start_position": 0,
+    "end_position": 398,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 56,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_57_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_57",
+    "passage_id": "page_57",
+    "text": "Find Common Elements in Two Arrays\npackage main\nimport \"fmt\"\nfunc main() { \narr1 := [5]int{10, 20, 30, 40, 50}\narr2 := [5]int{30, 40, 60, 70, 80}\nfmt.Println(\"Common elements:\")\nfor i := 0; i < len(arr1); i++ {\nfor j := 0; j < len(arr2); j++ {\nif arr1[i] == arr2[j] {\nfmt.Println(arr1[i])\n}\n}\n}\n}\nOutput: Common elements: 30 40",
+    "source": "Arrays-in-golang.pdf (page 57)",
+    "start_position": 0,
+    "end_position": 327,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 57,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_58_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_58",
+    "passage_id": "page_58",
+    "text": "Find the Missing Number: Suppose the array contains numbers from 1 to 5, but one number is missing.\npackage main\nimport \"fmt\"\nfunc main() {\narr := [4]int{1, 2, 4, 5}\nn := 5\nexpectedSum := n * (n + 1) / 2\nactualSum := 0\nfor i := 0; i < len(arr); i++ {\nactualSum = actualSum + arr[i]\n}\nmissing := expectedSum \u2013 actualSum\nfmt.Println(\"Missing number:\", missing)\n}\nOutput: Missing number: 3\nLogic: Expected sum = 1 + 2 + 3 + 4 + 5 = 15\nActual sum = 1 + 2 + 4 + 5 = 12\nMissing = 15 - 12 = 3",
+    "source": "Arrays-in-golang.pdf (page 58)",
+    "start_position": 0,
+    "end_position": 485,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 58,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_59_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_59",
+    "passage_id": "page_59",
+    "text": "number is missing.\npackage main\nimport \"fmt\"\nfunc main() {\narr := [4]int{1, 2, 4, 5}\nn := 5\nexpectedSum := n * (n + 1) / 2\nactualSum := 0\nfor i := 0; i < len(arr); i++ {\nactualSum = actualSum + arr[i]\n}\nmissing := expectedSum - actualSum\nfmt.Println(\"Missing number:\", missing)\n}\nOutput:\nMissing number: 3\nLogic:\nExpected sum = 1 + 2 + 3 + 4 + 5 = 15\nActual sum = 1 + 2 + 4 + 5 = 12",
+    "source": "Arrays-in-golang.pdf (page 59)",
+    "start_position": 0,
+    "end_position": 382,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 59,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  },
+  {
+    "chunk_id": "pdf_7b5beae9203fcbc9_page_60_chunk_0",
+    "document_id": "pdf_7b5beae9203fcbc9_page_60",
+    "passage_id": "page_60",
+    "text": "Thank you",
+    "source": "Arrays-in-golang.pdf (page 60)",
+    "start_position": 0,
+    "end_position": 9,
+    "metadata": {
+      "pdf_id": "7b5beae9203fcbc9",
+      "filename": "Arrays-in-golang.pdf",
+      "page_number": 60,
+      "dataset_split": "uploaded_pdf",
+      "document_type": "pdf_page",
+      "chunk_index": 0
+    }
+  }
+]

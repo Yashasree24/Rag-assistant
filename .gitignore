@@ -1,0 +1,21 @@
+.env
+__pycache__/
+.pytest_cache/
+data/chroma/
+data/processed/*
+data/evaluation/*
+data/uploads/*
+frontend/node_modules/
+frontend/dist/
+*.db
+
+# Virtual environments
+.venv/
+venv/
+ragg/rag_project/.venv/
+
+# Python cache
+*.pyc
+
+# IDE
+.vscode/

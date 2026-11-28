@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    env_file: [.env]
+    ports: ["8000:8000"]
+    volumes:
+      - ./data:/app/data
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports: ["8501:80"]
+    depends_on: [api]

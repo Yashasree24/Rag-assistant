@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "dataset": "Kaggle Single-Topic RAG Evaluation Dataset",
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "reranker_model": "BAAI/bge-reranker-base",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "chunk_strategy": "sentence",
+  "top_k": [1, 3, 5, 10],
+  "candidate_pool": 20,
+  "rerank_top_k": 5,
+  "hybrid_alpha": 0.6,
+  "keyword_boost_weight": 0.1,
+  "rrf_k": 60,
+  "experiments": [
+    "semantic", "bm25", "hybrid_weighted", "hybrid_weighted_keyword_boost",
+    "hybrid_rrf", "hybrid_reranked", "full_rag_grounding"
+  ],
+  "ablations": [
+    "full", "without_bm25", "without_semantic", "without_keyword_boost",
+    "without_rrf", "without_reranker", "without_citation_verification"
+  ]
+}
